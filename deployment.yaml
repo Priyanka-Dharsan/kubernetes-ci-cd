@@ -15,6 +15,6 @@ spec:
     spec:
       containers:
         - name: cicd-demo
-          image: priyankaashokan/cicd-demo:v1
+          image: priyankaashokan/cicd-demo:52f897ae4a0886d4e53900e9564eb311602f7451
           ports:
             - containerPort: 3000
